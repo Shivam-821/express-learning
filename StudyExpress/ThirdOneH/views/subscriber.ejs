@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subscribers</title>
+</head>
+<body>
+    <h1>Subscribers</h1>
+    <% if (subscribers.length > 0) { %>
+        <ul>
+            <% subscribers.forEach(subscriber => { %>
+                <li>
+                    <p><%= subscriber.username %></p>
+                </li>
+            <% }) %>
+        </ul>
+    <% } else { %>
+        <p>No subscribers found.</p>
+    <% } %>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body style="background-color: #3f404d; display: flex;flex-direction: column; align-items: center; justify-content: center;">
+  <h1 style="color: aliceblue;">Register</h1>
+  <form action="/register" method="post" style="display: flex; flex-direction: column; background-color: #b6b6e6; border: 2px solid #6b82a3; border-radius: 8px; box-shadow: 3px 2px 5px #555592; width: 400px;height: 270px; align-items: center;justify-content: center;gap: 10px; font-size: 15px; padding: 5px;color: #1f1616;">
+    <label for="username" style="margin-bottom: 0;">
+      Username: <br>
+       <input name="username" style="height: 20px; width: 220px;outline: none;" type="text" placeholder="Enter Username">
+    </label>
+    <label for="password" style="margin-top: 0;">
+      Password: <br>
+      <input name="password" style="height: 20px; width: 220px; outline: none;" type="password" placeholder="Enter Password">
+    </label>
+    <label for="secret">
+      Secret: <br>
+      <input name="secret" style="height: 20px; width: 220px; outline: none;" type="text" placeholder="Enter Secret">
+    </label>
+    <p style="font-size: 12px; height: 5px;">&nbsp;&nbsp;&nbsp;*we will never share your details with third party.</p>
+    <Button style="background-color: rgb(64, 122, 197); cursor: pointer; width: 90px; height: 28px; margin-top: 5px;outline: none;">Submit</Button>
+  </form>
+  <br>
+  <hr><hr>
+  <h1 style="color: aliceblue;">Log In</h1>
+  <form action="/login" method="post" style="display: flex; flex-direction: column; background-color: #b6b6e6; border: 2px solid #6b82a3; border-radius: 8px; box-shadow: 3px 2px 5px #555592; width: 400px;height: 200px; align-items: center;justify-content: center;gap: 10px; font-size: 15px; padding: 5px;color: #1f1616;">
+    <label for="username" style="margin-bottom: 0;">
+      Username: <br>
+       <input name="username" style="height: 20px; width: 220px;outline: none;" type="text" placeholder="Enter Username">
+    </label>
+    <label for="password" style="margin-top: 0;">
+      Password: <br>
+      <input name="password" style="height: 20px; width: 220px; outline: none;" type="password" placeholder="Enter Password">
+    </label>
+    <Button style="background-color: rgb(64, 122, 197); cursor: pointer; width: 90px; height: 28px; margin-top: 15px; outline: none;">Submit</Button>
+  </form>
+
+</body>
+</html>
